@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" width="900" height="900">
+  <title>KM</title>
+  <circle cx="450" cy="450" r="385" fill="#060606"/>
+  <circle cx="450" cy="450" r="358.25" fill="#fff"/>
+  <circle cx="450" cy="450" r="337.25" fill="#060606"/>
+  <path fill="#fff" d="M265.8 263.2H330V425L469 263.2H542L408.4 418.8 451 468.6 627 263.2H634.2V636.9H573.2V411.7L452.6 555.9H447L369.8 463.5 329.8 510.6V636.9H265.8Z"/>
+</svg>
